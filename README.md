@@ -60,9 +60,9 @@ I'm a software engineering graduate and developer who builds practical, well-str
 <table>
   <tr>
     <td width="50%" align="center">
-      <a href="https://github.com/Dasanayaka-K-S/Minmi-Restaurent-Admin-Dashboard">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=Dasanayaka-K-S&repo=Minmi-Restaurent-Admin-Dashboard&bg_color=0D1117&title_color=22D3EE&text_color=C9D1D9&icon_color=3B82F6&border_color=1F2A44" alt="Minmi Restaurant Admin Dashboard" />
-      </a>
+     <a href="https://github.com/Dasanayaka-K-S/Minmi-Restaurant-Admin-Dashboard">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Dasanayaka-K-S&repo=Minmi-Restaurant-Admin-Dashboard&bg_color=0D1117&title_color=22D3EE&text_color=C9D1D9&icon_color=3B82F6&border_color=1F2A44" alt="Minmi Restaurant Admin Dashboard" />
+</a>
     </td>
     <td width="50%" align="center">
       <a href="https://github.com/Dasanayaka-K-S/Minmi-Project-Files">
